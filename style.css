@@ -1,0 +1,256 @@
+#hero {
+    padding: 30px;
+    justify-content: center;
+    margin-left: 420px;
+    background-color: rgb(34, 34, 34);
+    max-width: 400px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.btn-primary {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+.card-bod {
+    background-color: rgb(0, 2, 46);
+    color: white;
+    padding: 2px;
+}
+
+#service {
+    padding: 30px;
+    margin-left: 420px;
+    background-color: rgb(67, 67, 67);
+    max-width: 400px;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.card-bo {
+    padding: 20px;
+    background-color: rgb(51, 0, 255);
+    color: white;
+}
+
+#home {
+    padding: 30px;
+    margin-left: 270px;
+    background-color: rgb(67, 67, 67);
+    max-width: 700px;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.card-b {
+    padding: 20px;
+    background-color: rgb(51, 0, 255);
+    color: white;
+}
+
+.card-w {
+    padding: 20px;
+    background-color: rgb(51, 0, 255);
+    color: white;
+}
+
+#about {
+    padding: 30px;
+    margin-left: 490px;
+    background-color: rgb(97, 0, 0);
+    max-width: 240px;
+    margin-top: 100px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.dropdown-toggle {
+    background-color: brown;
+}
+
+.dropdown-menu {
+    background-color: rgb(247, 103, 103);
+}
+
+.dropdown-menu li a {
+    color: rgb(255, 255, 255);
+}
+
+#content {
+    padding: 30px;
+    margin-left: 490px;
+    background-color: rgb(97, 0, 0);
+    max-width: 240px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.dropdown-menu {
+    background-color: rgb(46, 0, 0);
+}
+
+#restart {
+    padding: 10px;
+    margin-left: 490px;
+    background-color: rgb(72, 255, 0);
+    max-width: 120px;
+    margin-top: 50px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.btn-danger {
+    background-color: green;
+}
+
+.dropdown-divin {
+    background-color: rgb(56, 151, 56);
+}
+
+#info {
+    padding: 10px;
+    margin-left: 490px;
+    background-color: rgb(72, 255, 0);
+    max-width: 120px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-left: 610px;
+    margin-top: -67px;
+}
+
+#full {
+    padding: 30px;
+    margin-left: 320px;
+    background-color: rgb(0, 0, 0);
+    max-width: 640px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.btn-secondary {
+    background-color: black;
+}
+
+.icon {
+    background-color: rgb(42, 42, 42);
+}
+
+.h1 {
+    padding: 20px;
+    text-align: center;
+    color: aqua;
+}
+
+#offcan {
+    padding: 30px;
+    margin-left: 420px;
+    background-color: rgb(255, 0, 0);
+    max-width: 410px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#verb {
+    padding: 30px;
+    margin-left: 420px;
+    background-color: rgb(0, 21, 255);
+    max-width: 410px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#clas {
+    padding: 30px;
+    margin-left: 420px;
+    background-color: rgb(17, 255, 0);
+    max-width: 410px;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#popo {
+    padding: 30px;
+    margin-left: 450px;
+    max-width: 410px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#opop {
+    padding: 30px;
+    margin-left: 340px;
+    margin-top: 20px;
+
+}
+
+#iip {
+    padding: 30px;
+    margin-left: 440px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.btn-lg {
+    background-color: red;
+}
+
+#iu {
+    margin-left: 540px;
+    margin-bottom: 20px;
+}
+
+#ter {
+    padding: 20px;
+    margin-left: 150px;
+    max-width: 910px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    background-color: rgb(81, 81, 81);
+    border-radius: 20px;
+}
+
+#ye {
+    padding: 10px;
+    margin-left: 150px;
+    max-width: 910px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    background-color: rgb(161, 27, 27);
+    border-radius: 20px;
+}
+
+#fer {
+    padding: 10px;
+    margin-left: 150px;
+    max-width: 910px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    background-color: rgb(40, 0, 0);
+    border-radius: 20px;
+}
+
+#color {
+    padding: 10px;
+    margin-left: 150px;
+    max-width: 910px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    background-color: rgb(170, 170, 170);
+    border-radius: 20px;
+}
+
+#red {
+    padding: 10px;
+    margin-left: 150px;
+    max-width: 910px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    background-color: rgb(94, 169, 94);
+    border-radius: 20px;
+}
